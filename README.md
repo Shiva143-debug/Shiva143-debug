@@ -2,12 +2,12 @@
 <!-- ================= PROFILE HEADER ================= -->
 
 <div align="center">
-<!-- 
+
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,50:1D4ED8,100:06B6D4&text=SHIVA&fontColor=FFFFFF&fontSize=65&fontAlignY=45&animation=fadeIn&desc=FULL%20STACK%20DEVELOPER&descSize=20&descAlignY=65" width="100%" />
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;React.js+%7C+Node.js+%7C+PostgreSQL;Building+Modern+Web+%26+Mobile+Applications" alt="Typing SVG" />
-</a> -->
+</a>
 
 <p>
   <a href="https://shiva-tech.in">
