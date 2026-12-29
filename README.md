@@ -3,10 +3,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=360&color=0:0F172A,50:1D4ED8,100:06B6D4&text=SHIVA&fontColor=FFFFFF&fontSize=65&fontAlignY=40&animation=fadeIn&desc=FULL%20STACK%20DEVELOPER&descSize=22&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0F172A,50:1D4ED8,100:06B6D4&text=SHIVA&fontColor=FFFFFF&fontSize=65&fontAlignY=40&animation=fadeIn&desc=FULL%20STACK%20DEVELOPER&descSize=22&descAlignY=60" width="100%" />
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=2000&height=60&lines=Full+Stack+Developer+%7C+3%2B+Years+Experience;React.js+%7C+Node.js+%7C+PostgreSQL;Building+Modern+Web+%26+Mobile+Applications" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=1000&height=60&lines=Full+Stack+Developer+%7C+3%2B+Years+Experience;React.js+%7C+Node.js+%7C+PostgreSQL;Building+Modern+Web+%26+Mobile+Applications" alt="Typing SVG" />
 </a>
 
 <p>
@@ -77,7 +77,7 @@ I'm a **Full Stack Developer with 3 years of experience**, passionate about buil
 
 ### 💰 Expenditure Application
 
-<a href="https://github.com/Shiva143-debug/expenditure">
+<a href="https://github.com/Shiva143-debug/Expenditure-web">
 <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" />
 </a>
 
@@ -89,7 +89,7 @@ A financial management application for tracking expenses, earnings, savings, and
 
 ### 🧾 BillApp
 
-<a href="https://github.com/Shiva143-debug/billapp">
+<a href="https://github.com/Shiva143-debug/billpp">
 <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" />
 </a>
 
@@ -101,7 +101,7 @@ A billing application focused on simplifying billing operations and invoice mana
 
 ### 💎 Jewellery
 
-<a href="https://github.com/Shiva143-debug/jewellery">
+<a href="https://github.com/Shiva143-debug/Jewellary">
 <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" />
 </a>
 
@@ -125,7 +125,7 @@ A hostel management project focused on organizing hostel-related operations.
 
 ### 🌐 Personal Portfolio
 
-<a href="https://github.com/Shiva143-debug/portfolio">
+<a href="https://github.com/Shiva143-debug/my-portfolio">
 <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" />
 </a>
 
