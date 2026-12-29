@@ -3,10 +3,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0F172A,50:1D4ED8,100:06B6D4&text=SHIVA&fontColor=FFFFFF&fontSize=65&fontAlignY=40&animation=fadeIn&desc=FULL%20STACK%20DEVELOPER&descSize=22&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=350&color=0:0F172A,50:1D4ED8,100:06B6D4&text=SHIVA&fontColor=FFFFFF&fontSize=75&fontAlignY=40&animation=fadeIn&desc=FULL%20STACK%20DEVELOPER&descSize=25&descAlignY=60" width="100%" />
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=1000&height=60&lines=Full+Stack+Developer+%7C+3%2B+Years+Experience;React.js+%7C+Node.js+%7C+PostgreSQL;Building+Modern+Web+%26+Mobile+Applications" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=1200&height=100&lines=Full+Stack+Developer+%7C+3%2B+Years+Experience;React.js+%7C+Node.js+%7C+PostgreSQL;Building+Modern+Web+%26+Mobile+Applications" alt="Typing SVG" />
 </a>
 
 <p>
