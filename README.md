@@ -26,7 +26,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full Stack Developer with 3 years of experience**, passionate about building modern, responsive, and scalable web and mobile applications.
+I'm a **Full Stack Developer with 3+ years of experience**, passionate about building modern, responsive, and scalable web and mobile applications.
 
 - 💻 Experienced in frontend and backend development.
 - ⚛️ Building interactive interfaces with React.js.
